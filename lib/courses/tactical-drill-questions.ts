@@ -1,0 +1,223 @@
+export interface TacticalDrillQuestion {
+  id: string;
+  type?: string;
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+  lawReference: string;
+  category: string;
+}
+
+export const tacticalDrillQuestions: TacticalDrillQuestion[] = [
+  {
+    id: 'tac-drill-001',
+    question: 'When establishing a patrol base, what is the PRIMARY consideration?',
+    options: [
+      'Comfort of soldiers',
+      'Proximity to water',
+      'Defensible terrain with good observation',
+      'Distance from enemy',
+    ],
+    correctIndex: 2,
+    explanation: 'A patrol base must be tactically defensible with clear observation of approach routes. Comfort is secondary to security.',
+    lawReference: 'ZDF Patrolling Manual',
+    category: 'Patrol Base',
+  },
+  {
+    id: 'tac-drill-002',
+    question: 'What is the correct response when your patrol is caught in an ambush?',
+    options: [
+      'Halt and request reinforcement',
+      'Return to base immediately',
+      'React immediately with fire and movement',
+      'Wait for enemy to run out of ammunition',
+    ],
+    correctIndex: 2,
+    explanation: 'Immediate aggressive action prevents the enemy from consolidating their ambush position.',
+    lawReference: 'ZDF Tactical Manual',
+    category: 'Ambush',
+  },
+  {
+    id: 'tac-drill-003',
+    question: 'In a cordon and search operation, what must take PRIORITY?',
+    options: [
+      'Speed of execution',
+      'Civilian protection',
+      'Weapons recovery',
+      'Intelligence gathering',
+    ],
+    correctIndex: 1,
+    explanation: 'Civilian safety must always be the priority in operations near civilian populations.',
+    lawReference: 'ZDF Rules of Engagement',
+    category: 'Cordon and Search',
+  },
+  {
+    id: 'tac-drill-004',
+    question: 'What format should a verbal operation order follow?',
+    options: [
+      'Mission, Execution, Situation, Administration, Command',
+      'Situation, Mission, Execution, Administration, Command and Signal',
+      'Execution, Mission, Situation, Command, Administration',
+      'Command, Situation, Mission, Execution, Administration',
+    ],
+    correctIndex: 1,
+    explanation: 'The five-paragraph order format ensures all essential information is communicated clearly.',
+    lawReference: 'ZDF Battle Procedure Manual',
+    category: 'Orders',
+  },
+  {
+    id: 'tac-drill-005',
+    question: 'During fire and movement, what is the correct procedure?',
+    options: [
+      'All soldiers move at once',
+      'One group moves while another provides fire support, then alternate',
+      'Move only when enemy fire ceases',
+      'Individual soldiers move independently',
+    ],
+    correctIndex: 1,
+    explanation: 'Coordinated fire and movement with alternating groups provides security during advance.',
+    lawReference: 'ZDF Section Tactics Manual',
+    category: 'Fire and Movement',
+  },
+  {
+    id: 'tac-drill-006',
+    question: 'What is the minimum safe distance to maintain between elements during fire and movement?',
+    options: [
+      '10 meters',
+      '25 meters',
+      '50 meters',
+      'Depends on terrain and visibility',
+    ],
+    correctIndex: 3,
+    explanation: 'Distance varies based on terrain, visibility, and communication capabilities. Coordination is more important than specific distance.',
+    lawReference: 'ZDF Section Tactics Manual',
+    category: 'Fire and Movement',
+  },
+  {
+    id: 'tac-drill-007',
+    question: 'When conducting an attack on an insurgent camp, what should be established FIRST?',
+    options: [
+      'Attack position',
+      'Casualty collection point',
+      'Cordon to prevent escape',
+      'Fire support position',
+    ],
+    correctIndex: 2,
+    explanation: 'A cordon must be established first to prevent the enemy from escaping or receiving reinforcements.',
+    lawReference: 'ZDF Tactical Manual',
+    category: 'Attack',
+  },
+  {
+    id: 'tac-drill-008',
+    question: 'What action should be taken when receiving a verbal order under time pressure?',
+    options: [
+      'Acknowledge and execute immediately',
+      'Repeat back the key points to confirm understanding',
+      'Request written confirmation',
+      'Delegate interpretation to subordinates',
+    ],
+    correctIndex: 1,
+    explanation: 'Repeating key points ensures understanding even under time pressure.',
+    lawReference: 'ZDF Battle Procedure Manual',
+    category: 'Orders',
+  },
+  {
+    id: 'tac-drill-009',
+    question: 'During crowd dispersal operations, what type of force is authorized as first response?',
+    options: [
+      'Lethal force',
+      'Minimum necessary force',
+      'Overwhelming firepower',
+      'No force',
+    ],
+    correctIndex: 1,
+    explanation: 'Minimum necessary force must always be used, escalating only as required.',
+    lawReference: 'ZDF Internal Security Manual',
+    category: 'Crowd Dispersal',
+  },
+  {
+    id: 'tac-drill-010',
+    question: 'What is the purpose of an advance sheet in road block operations?',
+    options: [
+      'Speed record',
+      'Intelligence collection checklist',
+      'Equipment inventory',
+      'Personnel roster',
+    ],
+    correctIndex: 1,
+    explanation: 'Advance sheets guide personnel on what intelligence to collect and how to document observations.',
+    lawReference: 'ZDF Internal Security Manual',
+    category: 'Road Blocks',
+  },
+  {
+    id: 'tac-drill-011',
+    question: 'When establishing a military road block, what is the minimum number of personnel required?',
+    options: [
+      '2 soldiers',
+      '4 soldiers',
+      '6 soldiers',
+      'As determined by the tactical situation',
+    ],
+    correctIndex: 3,
+    explanation: 'Personnel requirements depend on the tactical situation, threat level, and mission objectives.',
+    lawReference: 'ZDF Internal Security Manual',
+    category: 'Road Blocks',
+  },
+  {
+    id: 'tac-drill-012',
+    question: 'What is the correct sequence for a section in contact conducting fire and movement?',
+    options: [
+      'Move, Fire, Assess, Repeat',
+      'Fix, Suppress, Move, Assault',
+      'Fire, Move, Fire, Move',
+      'Assess, Plan, Execute, Reassess',
+    ],
+    correctIndex: 1,
+    explanation: 'The correct sequence is: Fix the enemy with fire, suppress with heavy weapons, move to bound position, then assault.',
+    lawReference: 'ZDF Section Tactics Manual',
+    category: 'Fire and Movement',
+  },
+  {
+    id: 'tac-drill-013',
+    question: 'During counter-revolutionary warfare operations, what is the PRIMARY objective?',
+    options: [
+      'Destroy all enemy forces',
+      'Win civilian support while neutralizing threats',
+      'Territorial control',
+      'Prisoner capture',
+    ],
+    correctIndex: 1,
+    explanation: 'CRW operations focus on winning civilian support as the primary objective, with threat neutralization secondary.',
+    lawReference: 'ZDF Counter-Insurgency Manual',
+    category: 'Internal Security',
+  },
+  {
+    id: 'tac-drill-014',
+    question: 'What equipment is essential for establishing a patrol base at night?',
+    options: [
+      'Cooking facilities',
+      'Communications equipment only',
+      'Night observation devices and weapons',
+      'Sleeping equipment',
+    ],
+    correctIndex: 2,
+    explanation: 'Night observation and weapons are critical for security. Other considerations are secondary.',
+    lawReference: 'ZDF Patrolling Manual',
+    category: 'Patrol Base',
+  },
+  {
+    id: 'tac-drill-015',
+    question: 'In urban anti-terrorist operations, what takes precedence?',
+    options: [
+      'Speed of entry',
+      'Maximum force',
+      'Civilian casualty avoidance',
+      'Property preservation',
+    ],
+    correctIndex: 2,
+    explanation: 'Civilian protection is paramount in urban operations to maintain legitimacy and support.',
+    lawReference: 'ZDF Internal Security Manual',
+    category: 'Urban Operations',
+  },
+];
